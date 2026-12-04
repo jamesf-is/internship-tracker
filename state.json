@@ -80,7 +80,7 @@
    "posted": "2026-09-14",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -122,7 +122,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -138,7 +138,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-03",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "fad70734f79f38ee": {
    "title": "Avionics Engineering Intern",
@@ -150,7 +150,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -164,7 +164,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -696,7 +696,7 @@
    "posted": "2026-09-21",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -710,7 +710,7 @@
    "posted": "2026-09-30",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -752,7 +752,7 @@
    "posted": "2026-09-24",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -766,7 +766,7 @@
    "posted": "2026-09-18",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -808,7 +808,7 @@
    "posted": "2026-09-18",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -822,7 +822,7 @@
    "posted": "2026-09-22",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -850,7 +850,7 @@
    "posted": "2026-09-24",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1004,7 +1004,7 @@
    "posted": "2026-09-29",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1018,7 +1018,7 @@
    "posted": "2026-10-02",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1032,7 +1032,7 @@
    "posted": "2026-09-29",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1060,7 +1060,7 @@
    "posted": "2026-09-30",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1102,7 +1102,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1130,7 +1130,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1146,7 +1146,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-03",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "f46231892ccee0b4": {
    "title": "Ground Systems Engineering Intern",
@@ -1158,7 +1158,7 @@
    "posted": "2026-08-02",
    "year_confirmed": false,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1200,7 +1200,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1214,7 +1214,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1228,7 +1228,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1242,7 +1242,7 @@
    "posted": "2026-09-13",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1256,7 +1256,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1272,7 +1272,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-03",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "20500789c61874ff": {
    "title": "Neutron Mechanical Development Intern",
@@ -1340,7 +1340,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1396,7 +1396,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1410,7 +1410,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1424,7 +1424,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1494,7 +1494,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1508,7 +1508,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1536,7 +1536,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1550,7 +1550,7 @@
    "posted": "2026-08-03",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1578,7 +1578,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1592,7 +1592,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1608,7 +1608,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-03",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "c46f7b33b8d2accc": {
    "title": "Manufacturing Engineering Internship - Summer 2027",
@@ -1620,7 +1620,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1636,7 +1636,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-03",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "71f359a34dba0028": {
    "title": "Mission Operations Internship - Summer 2027",
@@ -1648,7 +1648,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1678,7 +1678,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-03",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "2f2a109dd3f0e7ae": {
    "title": "Thermal Engineering Internship - Summer 2027",
@@ -1704,7 +1704,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1718,7 +1718,7 @@
    "posted": "2026-09-10",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -1732,7 +1732,7 @@
    "posted": "2026-09-10",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -2790,7 +2790,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -2850,7 +2850,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -2865,7 +2865,7 @@
    "year_confirmed": true,
    "desc": "<h1>About the role</h1> <p>Summer internships will range between the months of May and September depending on university schedules. Internship is full-time and on-site in San Jose, California.</p> <p>The Assembly, Integration and Test (AIT) team at Muon is responsible for validation of spacecraft hardware through unit acceptance testing as well as spacecraft level integration testing. As a Test Engineering Intern, you will support the design, setup, and execution of tests for spacecraft subsystems. You will collaborate with engineers and technicians to develop test procedures, analyze data, an",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -3120,7 +3120,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Advanced Reentry Technologies</strong></p> <p><strong>Who We Are:<br></strong></p> <p>Inversion is an aerospace and defense company pioneering advanced reentry technology to enable next-generation capabilities from space. By combining high-performance materials, precision aerodynamics, and mission-driven autonomy, Inversion is transforming reentry into an operational capability for an entirely new class of missions.</p> <p>The company\u2019s highly maneuverable reentry spacecraft, Arc, is designed for rapid global cargo delivery, hypersonic testing, and other n",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -3135,7 +3135,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Advanced Reentry Technologies</strong></p> <p><strong>Who We Are:<br></strong></p> <p>Inversion is an aerospace and defense company pioneering advanced reentry technology to enable next-generation capabilities from space. By combining high-performance materials, precision aerodynamics, and mission-driven autonomy, Inversion is transforming reentry into an operational capability for an entirely new class of missions.</p> <p>The company\u2019s highly maneuverable reentry spacecraft, Arc, is designed for rapid global cargo delivery, hypersonic testing, and other n",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -3480,7 +3480,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Advanced Reentry Technologies</strong></p> <p><strong>Who We Are:<br></strong></p> <p>Inversion is an aerospace and defense company pioneering advanced reentry technology to enable next-generation capabilities from space. By combining high-performance materials, precision aerodynamics, and mission-driven autonomy, Inversion is transforming reentry into an operational capability for an entirely new class of missions.</p> <p>The company\u2019s highly maneuverable reentry spacecraft, Arc, is designed for rapid global cargo delivery, hypersonic testing, and other n",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -3615,7 +3615,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -3705,7 +3705,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><h2><span data-contrast=\"none\">About Varda</span></h2> <p>Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules.&nbsp;<strong>Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses.</strong></p> <p>From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products use",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -4245,7 +4245,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>ABOUT ROCKET LAB</strong></p> <p>Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us.</p></div><div> <div> <p>As a&nbsp;Grounds Systems&nbsp;Engineering&nbsp;Intern&nbsp;based at Rocket Lab\u2019s site in&nbsp;Stennis,&nbsp;Mississippi, you will have the opportunity to support the&nbsp;Test Ground Syst",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -4740,7 +4740,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-14",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -5145,7 +5145,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -6810,7 +6810,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>ABOUT ROCKET LAB</strong></p> <p>Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us.</p></div><div> <div> <p>As a&nbsp;Grounds Systems&nbsp;Engineering&nbsp;Intern&nbsp;based at Rocket Lab\u2019s site in&nbsp;Middle River,&nbsp;Maryland&nbsp;you will have the opportunity to support the&nbsp;team as th",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -6885,7 +6885,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -7170,7 +7170,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><h2><span data-contrast=\"none\">About Varda</span></h2> <p>Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules.&nbsp;<strong>Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses.</strong></p> <p>From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products use",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -7800,7 +7800,7 @@
    "year_confirmed": true,
    "desc": "<h1>About the role</h1> <p>Summer internships will range between the months of May and September depending on university schedules. Internship is full-time and on-site in Mountain View, CA.</p> <p><strong>The Security team at Muon protects the systems, data, and infrastructure behind everything we build \u2014 from engineer laptops to the cloud and on-prem systems that power our spacecraft programs. As a Security Engineering Intern, you will get hands-on experience with practical IT security: helping implement standard security controls, tracking down security findings, and working with the team to",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -7995,7 +7995,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -8895,7 +8895,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -9600,7 +9600,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -9615,7 +9615,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   },
@@ -9677,7 +9677,7 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "f2485c550b078f57": {
    "title": "Engineering Intern",
@@ -9751,6 +9751,141 @@
    "desc": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
+   "emailed": true,
+   "closed": false
+  },
+  "47752b9f209a9754": {
+   "title": "Systems Engineer Intern",
+   "company": "Draper",
+   "location": "Cambridge, MA",
+   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
+   "src": "simplify",
+   "prio": 1,
+   "posted": "2026-12-03",
+   "year_confirmed": true,
+   "desc": "Summer 2027",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "emailed": true,
+   "closed": false
+  },
+  "4fbed111c7dedd93": {
+   "title": "Intern, Systems Engineer",
+   "company": "L3Harris Technologies",
+   "location": "Colorado Springs, CO",
+   "url": "https://www.linkedin.com/jobs/view/intern-systems-engineer-at-l3harris-technologies-4497264227",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-02",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "emailed": true,
+   "closed": false
+  },
+  "7dbe9bb174de7989": {
+   "title": "Systems Engineer (Integration & Test) - Intern",
+   "company": "Lockheed Martin",
+   "location": "Moorestown, NJ",
+   "url": "https://www.linkedin.com/jobs/view/systems-engineer-integration-test-intern-at-lockheed-martin-4495403449",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-02",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "emailed": true,
+   "closed": false
+  },
+  "6ea310823f56fa1b": {
+   "title": "Systems Engineer Intern",
+   "company": "Lockheed Martin",
+   "location": "Huntsville, AL",
+   "url": "https://www.linkedin.com/jobs/view/systems-engineer-intern-at-lockheed-martin-4496114768",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-04",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "emailed": true,
+   "closed": false
+  },
+  "9474519b7417fb8f": {
+   "title": "2027 Summer Internship - Test Engineering",
+   "company": "Sierra Space",
+   "location": "Louisville, CO",
+   "url": "https://www.linkedin.com/jobs/view/2027-summer-internship-test-engineering-at-sierra-space-4497854883",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-02",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "emailed": true,
+   "closed": false
+  },
+  "db2218103cffe3eb": {
+   "title": "Test Engineering Intern \u2013 EE Major (ANX0057)",
+   "company": "AeroNex Systems",
+   "location": "Milwaukee, WI",
+   "url": "https://www.linkedin.com/jobs/view/test-engineering-intern-%E2%80%93-ee-major-anx0057-at-aeronex-systems-4498597677",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-04",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "emailed": true,
+   "closed": false
+  },
+  "aab2bdae21ab0c26": {
+   "title": "2027 Test Engineer Intern - Sykesville MD",
+   "company": "Northrop Grumman",
+   "location": "Sykesville, MD",
+   "url": "https://www.linkedin.com/jobs/view/2027-test-engineer-intern-sykesville-md-at-northrop-grumman-4498279986",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-04",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "emailed": true,
+   "closed": false
+  },
+  "72edc7f6c6e104af": {
+   "title": "2027 Internship - Mechanical Engineer, Shipboard Systems",
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "location": "Laurel, MD",
+   "url": "https://www.linkedin.com/jobs/view/2027-internship-mechanical-engineer-shipboard-systems-at-johns-hopkins-applied-physics-laboratory-4497550951",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-04",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "emailed": true,
+   "closed": false
+  },
+  "e73b6bb5a09e4be5": {
+   "title": "GNC and Astrodynamics Engineering Intern (Summer 2027)",
+   "company": "Scout Space",
+   "location": "United States",
+   "url": "https://www.linkedin.com/jobs/view/gnc-and-astrodynamics-engineering-intern-summer-2027-at-scout-space-4495460688",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-03",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
    "emailed": true,
    "closed": false
   }
@@ -23517,8 +23652,8 @@
    "checked": "2026-11-24"
   }
  },
- "last_email_date": "2026-12-03",
- "runs": 108,
+ "last_email_date": "2026-12-04",
+ "runs": 109,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
@@ -23553,6 +23688,7 @@
   "https://careers.jhuapl.edu/jobs/59901?icims=1",
   "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1",
   "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094",
+  "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
   "https://ebi.wd5.myworkdayjobs.com/ebadcareers/job/Simsbury-CT/Development-Engineer-Intern_REQ107694",
   "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278813",
   "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-MBSE-Intern--Summer-2027-_REQ36670-1",
@@ -23834,6 +23970,7 @@
   "https://www.linkedin.com/jobs/view/2027-flight-test-engineer-intern-at-anduril-industries-4479594996",
   "https://www.linkedin.com/jobs/view/2027-guidance-navigation-and-controls-intern-chandler-az-at-northrop-grumman-4495252691",
   "https://www.linkedin.com/jobs/view/2027-intern-guidance-navigation-and-control-engineer-at-northrop-grumman-4480859577",
+  "https://www.linkedin.com/jobs/view/2027-internship-mechanical-engineer-shipboard-systems-at-johns-hopkins-applied-physics-laboratory-4497550951",
   "https://www.linkedin.com/jobs/view/2027-internship-mechanical-fabrication-intern-at-johns-hopkins-applied-physics-laboratory-4488998550",
   "https://www.linkedin.com/jobs/view/2027-internship-missile-reentry-and-hypersonics-systems-performance-at-johns-hopkins-applied-physics-laboratory-4482216750",
   "https://www.linkedin.com/jobs/view/2027-internship-vehicle-design-and-technologies-intern-at-johns-hopkins-applied-physics-laboratory-4491369025",
@@ -23866,11 +24003,13 @@
   "https://www.linkedin.com/jobs/view/2027-summer-internship-aerospace-engineering-at-sierra-space-4492231447",
   "https://www.linkedin.com/jobs/view/2027-summer-internship-propulsion-engineering-at-sierra-space-4492229492",
   "https://www.linkedin.com/jobs/view/2027-summer-internship-systems-engineering-at-sierra-space-4492232623",
+  "https://www.linkedin.com/jobs/view/2027-summer-internship-test-engineering-at-sierra-space-4497854883",
   "https://www.linkedin.com/jobs/view/2027-summer-propulsion-engineer-hypersonic-vehicle-intern-at-ursa-major-4482779329",
   "https://www.linkedin.com/jobs/view/2027-systems-engineer-intern-cape-canaveral-fl-at-northrop-grumman-4483326164",
   "https://www.linkedin.com/jobs/view/2027-systems-engineering-intern-aurora-co-at-northrop-grumman-4480854861",
   "https://www.linkedin.com/jobs/view/2027-systems-engineering-intern-boulder-co-at-northrop-grumman-4485639521",
   "https://www.linkedin.com/jobs/view/2027-systems-engineering-intern-colorado-springs-co-at-northrop-grumman-4480864379",
+  "https://www.linkedin.com/jobs/view/2027-test-engineer-intern-sykesville-md-at-northrop-grumman-4498279986",
   "https://www.linkedin.com/jobs/view/2027-thermal-engineer-intern-azusa-ca-at-northrop-grumman-4492781568",
   "https://www.linkedin.com/jobs/view/2027-thermal-propulsion-engineer-intern-redondo-beach-ca-at-northrop-grumman-4492298009",
   "https://www.linkedin.com/jobs/view/2027aeronautical-integration-and-test-intern-huntsville-al-at-northrop-grumman-4482429426",
@@ -23929,6 +24068,7 @@
   "https://www.linkedin.com/jobs/view/flight-test-instrumentation-engineer-intern-at-lockheed-martin-4491611992",
   "https://www.linkedin.com/jobs/view/ge-aerospace-research-coatings-internship-at-ge-aerospace-4492204517",
   "https://www.linkedin.com/jobs/view/ge-aerospace-research-composites-internship-2027-at-ge-aerospace-4491748290",
+  "https://www.linkedin.com/jobs/view/gnc-and-astrodynamics-engineering-intern-summer-2027-at-scout-space-4495460688",
   "https://www.linkedin.com/jobs/view/gnc-systems-engineering-intern-summer-2027-at-draper-4487346751",
   "https://www.linkedin.com/jobs/view/guidance-navigation-and-control-intern-summer-2027-at-astranis-space-technologies-4469403409",
   "https://www.linkedin.com/jobs/view/guidance-navigation-controls-gn-c-engineering-intern-summer-2027-at-bae-systems-inc-4477728955",
@@ -23958,6 +24098,7 @@
   "https://www.linkedin.com/jobs/view/intern-pcba-manufacturing-at-castelion-4491598710",
   "https://www.linkedin.com/jobs/view/intern-r-d-undergraduate-summer-advanced-concepts-engineering-onsite-at-sandia-national-laboratories-4486581071",
   "https://www.linkedin.com/jobs/view/intern-spacecraft-test-engineering-at-general-atomics-4492212437",
+  "https://www.linkedin.com/jobs/view/intern-systems-engineer-at-l3harris-technologies-4497264227",
   "https://www.linkedin.com/jobs/view/intern-systems-engineering-at-l3harris-technologies-4487745894",
   "https://www.linkedin.com/jobs/view/intern-thermal-engineering-at-intuitive-machines-4495264196",
   "https://www.linkedin.com/jobs/view/isc-university-relations-development-program-urdp-engineering-summer-2027-intern-minneapolis-mn-and-clearwater-fl-u-s-citizen-required-at-honeywell-aerospace-4462096225",
@@ -24097,12 +24238,14 @@
   "https://www.linkedin.com/jobs/view/summer-research-program-intern-2027-structural-thermal-fluids-engineering-group-group-07-74-at-mit-lincoln-laboratory-4482145654",
   "https://www.linkedin.com/jobs/view/system-test-development-intern-missile-focus-summer-2027-at-bae-systems-inc-4476076408",
   "https://www.linkedin.com/jobs/view/systems-engineer-integration-and-test-intern-at-lockheed-martin-4477393606",
+  "https://www.linkedin.com/jobs/view/systems-engineer-integration-test-intern-at-lockheed-martin-4495403449",
   "https://www.linkedin.com/jobs/view/systems-engineer-intern-at-collins-aerospace-4484089962",
   "https://www.linkedin.com/jobs/view/systems-engineer-intern-at-leidos-4491684710",
   "https://www.linkedin.com/jobs/view/systems-engineer-intern-at-lockheed-martin-4483479259",
   "https://www.linkedin.com/jobs/view/systems-engineer-intern-at-lockheed-martin-4488955968",
   "https://www.linkedin.com/jobs/view/systems-engineer-intern-at-lockheed-martin-4490475036",
   "https://www.linkedin.com/jobs/view/systems-engineer-intern-at-lockheed-martin-4491945104",
+  "https://www.linkedin.com/jobs/view/systems-engineer-intern-at-lockheed-martin-4496114768",
   "https://www.linkedin.com/jobs/view/systems-engineer-intern-onsite-at-collins-aerospace-4473019486",
   "https://www.linkedin.com/jobs/view/systems-engineer-intern-summer-2027-at-rocketdyne-4490907803",
   "https://www.linkedin.com/jobs/view/systems-engineer-intern-summer-2027-at-rocketdyne-4490922343",
@@ -24138,6 +24281,7 @@
   "https://www.linkedin.com/jobs/view/test-engineer-intern-summer-2027-at-rocketdyne-4490904876",
   "https://www.linkedin.com/jobs/view/test-engineer-intern-summer-2027-at-sierra-nevada-corporation-4491328845",
   "https://www.linkedin.com/jobs/view/test-engineering-intern-%E2%80%93-ee-major-anx0050-at-aeronex-systems-4494693619",
+  "https://www.linkedin.com/jobs/view/test-engineering-intern-%E2%80%93-ee-major-anx0057-at-aeronex-systems-4498597677",
   "https://www.linkedin.com/jobs/view/test-engineering-intern-at-lockheed-martin-4477389818",
   "https://www.linkedin.com/jobs/view/test-engineering-intern-at-lockheed-martin-4493839182",
   "https://www.linkedin.com/jobs/view/test-engineering-intern-summer-2027-at-collins-aerospace-4482758857",
