@@ -3390,7 +3390,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-05",
    "emailed": true,
    "closed": false
   },
@@ -4530,7 +4530,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-12-05",
    "emailed": true,
    "closed": false
   },
@@ -4740,7 +4740,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "emailed": true,
    "closed": false
   },
@@ -9962,6 +9962,51 @@
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05",
    "emailed": true,
+   "closed": false
+  },
+  "3df930ee10b2d032": {
+   "title": "Manufacturing Engineering Intern",
+   "company": "L3Harris Technologies",
+   "location": "Mason, OH",
+   "url": "https://www.linkedin.com/jobs/view/manufacturing-engineering-intern-at-l3harris-technologies-4498903199",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-05",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "emailed": false,
+   "closed": false
+  },
+  "1d3bc6f4d2bd9b25": {
+   "title": "2027 Process Engineering Intern - San Diego CA",
+   "company": "Northrop Grumman",
+   "location": "San Diego, CA",
+   "url": "https://www.linkedin.com/jobs/view/2027-process-engineering-intern-san-diego-ca-at-northrop-grumman-4498280888",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-04",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "emailed": false,
+   "closed": false
+  },
+  "26f5c19fce1ef416": {
+   "title": "Engineering Intern",
+   "company": "Pursuit Aerospace",
+   "location": "Morton, IL",
+   "url": "https://www.linkedin.com/jobs/view/engineering-intern-at-pursuit-aerospace-4489516142",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-04",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "emailed": false,
    "closed": false
   }
  },
@@ -23728,7 +23773,7 @@
   }
  },
  "last_email_date": "2026-12-05",
- "runs": 111,
+ "runs": 112,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
