@@ -8145,7 +8145,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -8490,7 +8490,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -8535,7 +8535,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -8670,7 +8670,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -9915,7 +9915,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -10050,7 +10050,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -10065,7 +10065,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -10080,7 +10080,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -10140,7 +10140,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -10215,7 +10215,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "emailed": true,
    "closed": false
   },
@@ -10410,8 +10410,38 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "emailed": true,
+   "closed": false
+  },
+  "8aea81360d43cbab": {
+   "title": "Tactical Solutions Systems Engineering Intern, Summer 2027",
+   "company": "BAE Systems, Inc.",
+   "location": "Westminster, CO",
+   "url": "https://www.linkedin.com/jobs/view/tactical-solutions-systems-engineering-intern-summer-2027-at-bae-systems-inc-4498335339",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-10",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "emailed": false,
+   "closed": false
+  },
+  "863b1dae0bcab395": {
+   "title": "E-Space 2027 Summer Internship, Arlington TX",
+   "company": "E-Space",
+   "location": "Arlington, TX",
+   "url": "https://www.linkedin.com/jobs/view/e-space-2027-summer-internship-arlington-tx-at-e-space-4464252885",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-09",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "emailed": false,
    "closed": false
   }
  },
@@ -24178,7 +24208,7 @@
   }
  },
  "last_email_date": "2026-12-09",
- "runs": 119,
+ "runs": 120,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
