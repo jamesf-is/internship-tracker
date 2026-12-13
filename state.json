@@ -5535,7 +5535,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -5790,7 +5790,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -9090,7 +9090,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -9150,7 +9150,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -10560,6 +10560,21 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Welcome to Planet. We believe in using space to help life on Earth.</strong></p> <p>Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.</p> <p>Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power res",
    "first_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
+   "emailed": false,
+   "closed": false
+  },
+  "da8938e18130e823": {
+   "title": "GE Aerospace Research - 2027 Internship:  Power Controls & Systems",
+   "company": "GE Aerospace",
+   "location": "Niskayuna, NY",
+   "url": "https://www.linkedin.com/jobs/view/ge-aerospace-research-2027-internship-power-controls-systems-at-ge-aerospace-4501525749",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-11",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
    "emailed": false,
    "closed": false
@@ -24328,7 +24343,7 @@
   }
  },
  "last_email_date": "2026-12-09",
- "runs": 125,
+ "runs": 126,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
