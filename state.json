@@ -122,7 +122,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -150,7 +150,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -164,7 +164,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -236,7 +236,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-27",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "94e781ebb540b025": {
    "title": "Intern - Aerospace/ Aeronautical Engineering",
@@ -250,7 +250,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-23",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "d4855fb169ba2c2e": {
    "title": "Systems Engineer - Spring/Summer Co-op 2027 - (Onsite)",
@@ -264,7 +264,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "8d2855122c4e2f2f": {
    "title": "Fleet Reliability Intern (2027 Summer Internship)",
@@ -278,7 +278,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "72756b2aa2cf264f": {
    "title": "System Test Development Intern (Missile Focus), Summer 2027",
@@ -292,7 +292,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-28",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "d7a665872205ffd3": {
    "title": "Assembly, Integration, and Test Intern (Summer 2027)",
@@ -306,7 +306,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-26",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "5444ccd15a9ac119": {
    "title": "Mechanical Engineering Intern (Summer 2027)",
@@ -334,7 +334,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-14",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "49ef8465b2e1526a": {
    "title": "Mechanical Engineer Intern (Summer 2027)",
@@ -376,7 +376,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "48c9419695433303": {
    "title": "Mechanical Engineering Intern - Summer 2027 (U.S. Person Required)",
@@ -390,7 +390,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-02",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "d7fb17a41ece0d85": {
    "title": "Mechanical and Aerospace Engineering Intern",
@@ -404,7 +404,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "ee02dbd3ae11a01c": {
    "title": "Summer 2027 Engineering Internship/Co-op",
@@ -418,7 +418,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-07",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "0e9e398e9f5183a9": {
    "title": "Summer 2027 Graduate Engineer Internship/Co-op",
@@ -558,7 +558,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-07",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "bb1319a2baa391db": {
    "title": "Intern - Mechanical Engineer",
@@ -656,7 +656,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-07",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "da6c7d082c9e3a39": {
    "title": "GE Vernova Battery Engineering & Technology Intern - Summer 2027",
@@ -696,7 +696,7 @@
    "posted": "2026-09-21",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -710,7 +710,7 @@
    "posted": "2026-09-30",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -752,7 +752,7 @@
    "posted": "2026-09-24",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -766,7 +766,7 @@
    "posted": "2026-09-18",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -808,7 +808,7 @@
    "posted": "2026-09-18",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -822,7 +822,7 @@
    "posted": "2026-09-22",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -850,7 +850,7 @@
    "posted": "2026-09-24",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1018,7 +1018,7 @@
    "posted": "2026-10-02",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1032,7 +1032,7 @@
    "posted": "2026-09-29",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1060,7 +1060,7 @@
    "posted": "2026-09-30",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1102,7 +1102,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1130,7 +1130,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1158,7 +1158,7 @@
    "posted": "2026-08-02",
    "year_confirmed": false,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1200,7 +1200,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1214,7 +1214,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1228,7 +1228,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1242,7 +1242,7 @@
    "posted": "2026-09-13",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1256,7 +1256,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1340,7 +1340,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1396,7 +1396,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1410,7 +1410,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1424,7 +1424,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1494,7 +1494,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1508,7 +1508,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1536,7 +1536,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1550,7 +1550,7 @@
    "posted": "2026-08-03",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1578,7 +1578,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1592,7 +1592,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1620,7 +1620,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1648,7 +1648,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1704,7 +1704,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1718,7 +1718,7 @@
    "posted": "2026-09-10",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -1732,7 +1732,7 @@
    "posted": "2026-09-10",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -2000,7 +2000,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "5017ffe2971f5bf8": {
    "title": "Naval Architecture and Marine Engineering Intern",
@@ -2028,7 +2028,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "9a3151f4cb8ba8fd": {
    "title": "Roadway Engineering Intern",
@@ -2042,7 +2042,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "e181b5b02a6d00d5": {
    "title": "Engineering Intern (UAE National)",
@@ -2056,7 +2056,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "ea52a0f06f6c6e5e": {
    "title": "Bridge Engineering Intern - Summer 2027",
@@ -2070,7 +2070,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "a0e23c1f9ce0a010": {
    "title": "Roadway Engineering Intern - Summer 2027",
@@ -2084,7 +2084,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "28c9b14c80e2b269": {
    "title": "Structural Engineer Intern - Summer 2027",
@@ -2112,7 +2112,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "17afe42cd598698a": {
    "title": "Traffic Engineering Intern - Summer 2027",
@@ -2126,7 +2126,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "28c2e68faa7ca92f": {
    "title": "Drainage Engineering Intern - Summer 2027",
@@ -2140,7 +2140,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "0a35ba8218a51c77": {
    "title": "Construction Engineering Intern - Summer 2027",
@@ -2154,7 +2154,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "4959b99bb05acc01": {
    "title": "Engineering Internship Summer 2027",
@@ -2196,7 +2196,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "1574f3fa54a3c831": {
    "title": "Summer 2027 Aerospace Systems Engineering Intern - Graduate",
@@ -2267,7 +2267,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "135582ffcfeb91bd": {
    "title": "Engineering Intern",
@@ -2282,7 +2282,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-05",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "905cf0c6396e570e": {
    "title": "Manufacturing Engineering Co-op (Spring/Summer 2027)",
@@ -2297,7 +2297,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "7462496f3866ce25": {
    "title": "Intern, Manufacturing Engineer",
@@ -2312,7 +2312,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "8d18a96286fee1f6": {
    "title": "Product Quality Engineering Intern (Summer 2027)",
@@ -2327,7 +2327,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-10-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "47f209180820f887": {
    "title": "Summer 2027 - Advanced Manufacturing Engineering Intern",
@@ -2582,7 +2582,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-11-15",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "79a1dd32e00bcb8d": {
    "title": "Aerospace Engineering Intern (Summer 2027)",
@@ -2790,7 +2790,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -2850,7 +2850,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -2865,7 +2865,7 @@
    "year_confirmed": true,
    "desc": "<h1>About the role</h1> <p>Summer internships will range between the months of May and September depending on university schedules. Internship is full-time and on-site in San Jose, California.</p> <p>The Assembly, Integration and Test (AIT) team at Muon is responsible for validation of spacecraft hardware through unit acceptance testing as well as spacecraft level integration testing. As a Test Engineering Intern, you will support the design, setup, and execution of tests for spacecraft subsystems. You will collaborate with engineers and technicians to develop test procedures, analyze data, an",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -3120,7 +3120,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Advanced Reentry Technologies</strong></p> <p><strong>Who We Are:<br></strong></p> <p>Inversion is an aerospace and defense company pioneering advanced reentry technology to enable next-generation capabilities from space. By combining high-performance materials, precision aerodynamics, and mission-driven autonomy, Inversion is transforming reentry into an operational capability for an entirely new class of missions.</p> <p>The company\u2019s highly maneuverable reentry spacecraft, Arc, is designed for rapid global cargo delivery, hypersonic testing, and other n",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -3135,7 +3135,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Advanced Reentry Technologies</strong></p> <p><strong>Who We Are:<br></strong></p> <p>Inversion is an aerospace and defense company pioneering advanced reentry technology to enable next-generation capabilities from space. By combining high-performance materials, precision aerodynamics, and mission-driven autonomy, Inversion is transforming reentry into an operational capability for an entirely new class of missions.</p> <p>The company\u2019s highly maneuverable reentry spacecraft, Arc, is designed for rapid global cargo delivery, hypersonic testing, and other n",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -3480,7 +3480,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Advanced Reentry Technologies</strong></p> <p><strong>Who We Are:<br></strong></p> <p>Inversion is an aerospace and defense company pioneering advanced reentry technology to enable next-generation capabilities from space. By combining high-performance materials, precision aerodynamics, and mission-driven autonomy, Inversion is transforming reentry into an operational capability for an entirely new class of missions.</p> <p>The company\u2019s highly maneuverable reentry spacecraft, Arc, is designed for rapid global cargo delivery, hypersonic testing, and other n",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -3705,7 +3705,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><h2><span data-contrast=\"none\">About Varda</span></h2> <p>Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules.&nbsp;<strong>Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses.</strong></p> <p>From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products use",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -4245,7 +4245,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>ABOUT ROCKET LAB</strong></p> <p>Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us.</p></div><div> <div> <p>As a&nbsp;Grounds Systems&nbsp;Engineering&nbsp;Intern&nbsp;based at Rocket Lab\u2019s site in&nbsp;Stennis,&nbsp;Mississippi, you will have the opportunity to support the&nbsp;Test Ground Syst",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -6810,7 +6810,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>ABOUT ROCKET LAB</strong></p> <p>Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us.</p></div><div> <div> <p>As a&nbsp;Grounds Systems&nbsp;Engineering&nbsp;Intern&nbsp;based at Rocket Lab\u2019s site in&nbsp;Middle River,&nbsp;Maryland&nbsp;you will have the opportunity to support the&nbsp;team as th",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -6885,7 +6885,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -7170,7 +7170,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><h2><span data-contrast=\"none\">About Varda</span></h2> <p>Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules.&nbsp;<strong>Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses.</strong></p> <p>From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products use",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -8895,7 +8895,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -9600,7 +9600,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -9765,7 +9765,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -10035,7 +10035,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -10230,7 +10230,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -10260,7 +10260,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -10380,7 +10380,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -10395,7 +10395,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -10560,7 +10560,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Welcome to Planet. We believe in using space to help life on Earth.</strong></p> <p>Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.</p> <p>Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power res",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "emailed": false,
    "closed": false
   }
@@ -24328,7 +24328,7 @@
   }
  },
  "last_email_date": "2026-12-09",
- "runs": 124,
+ "runs": 125,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
