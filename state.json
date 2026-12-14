@@ -248,9 +248,9 @@
    "posted": "2026-10-10",
    "year_confirmed": false,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-13",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "d4855fb169ba2c2e": {
    "title": "Systems Engineer - Spring/Summer Co-op 2027 - (Onsite)",
@@ -1160,7 +1160,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "630c95399442ff21": {
    "title": "HITL Engineering Intern Summer 2027",
@@ -3930,7 +3930,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -6120,7 +6120,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-10-30",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -6660,7 +6660,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -8445,7 +8445,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-13",
    "emailed": true,
    "closed": false
   },
@@ -10426,7 +10426,7 @@
    "desc": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-12",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "863b1dae0bcab395": {
@@ -10441,7 +10441,7 @@
    "desc": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "d0e03e2481f5ec41": {
@@ -10456,7 +10456,7 @@
    "desc": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "d79cc247a099de9a": {
@@ -10471,7 +10471,7 @@
    "desc": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "966f582d40a129b1": {
@@ -10486,7 +10486,7 @@
    "desc": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "13006b15700363d8": {
@@ -10501,7 +10501,7 @@
    "desc": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "35bb0d90d9efa882": {
@@ -10516,7 +10516,7 @@
    "desc": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "35c0809434e04634": {
@@ -10531,7 +10531,7 @@
    "desc": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "be59f69e700aca15": {
@@ -10545,8 +10545,8 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
-   "emailed": false,
+   "last_seen": "2026-12-13",
+   "emailed": true,
    "closed": false
   },
   "d95f6332d309ac64": {
@@ -10561,7 +10561,7 @@
    "desc": "<div class=\"content-intro\"><p><strong>Welcome to Planet. We believe in using space to help life on Earth.</strong></p> <p>Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.</p> <p>Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power res",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-13",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "da8938e18130e823": {
@@ -10576,7 +10576,67 @@
    "desc": "",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
-   "emailed": false,
+   "emailed": true,
+   "closed": false
+  },
+  "b1d75a3ad045fc63": {
+   "title": "Manufacturing Execution System (MES) Co-Op (Spring/Summer 2027)",
+   "company": "Collins Aerospace",
+   "location": "Cedar Rapids, IA",
+   "url": "https://www.linkedin.com/jobs/view/manufacturing-execution-system-mes-co-op-spring-summer-2027-at-collins-aerospace-4501308740",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-11",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "emailed": true,
+   "closed": false
+  },
+  "45e02bbdf2eb5f4d": {
+   "title": "Manufacturing Engineering Intern - Summer of 2027",
+   "company": "Crane Aerospace & Electronics",
+   "location": "Lynnwood, WA",
+   "url": "https://www.linkedin.com/jobs/view/manufacturing-engineering-intern-summer-of-2027-at-crane-aerospace-electronics-4499790611",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-11",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "emailed": true,
+   "closed": false
+  },
+  "4e973fae112d9eee": {
+   "title": "Summer 2027 - Manufacturing Internship",
+   "company": "CesiumAstro",
+   "location": "Austin, TX",
+   "url": "https://www.linkedin.com/jobs/view/summer-2027-manufacturing-internship-at-cesiumastro-4467929203",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-11",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "emailed": true,
+   "closed": false
+  },
+  "98c3f267b48cfb1f": {
+   "title": "Manufacturing Engineering Intern Summer 2027",
+   "company": "Stratolaunch",
+   "location": "Mojave, CA",
+   "url": "https://www.linkedin.com/jobs/view/manufacturing-engineering-intern-summer-2027-at-stratolaunch-4484831129",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-11",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "emailed": true,
    "closed": false
   }
  },
@@ -24342,8 +24402,8 @@
    "checked": "2026-12-08"
   }
  },
- "last_email_date": "2026-12-09",
- "runs": 126,
+ "last_email_date": "2026-12-13",
+ "runs": 127,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
@@ -24411,6 +24471,7 @@
   "https://job-boards.greenhouse.io/muonspace/jobs/5256286007",
   "https://job-boards.greenhouse.io/muonspace/jobs/5256288007",
   "https://job-boards.greenhouse.io/muonspace/jobs/5294028007",
+  "https://job-boards.greenhouse.io/planetlabs/jobs/8458225",
   "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
   "https://job-boards.greenhouse.io/planetlabs/jobs/8458771",
   "https://job-boards.greenhouse.io/rocketlab/jobs/7819101003",
@@ -24699,6 +24760,7 @@
   "https://www.linkedin.com/jobs/view/2027-summer-intern-mechanical-engineering-6436-at-shield-4494433413",
   "https://www.linkedin.com/jobs/view/2027-summer-intern-systems-engineering-onsite-at-collins-aerospace-4484010211",
   "https://www.linkedin.com/jobs/view/2027-summer-internship-aerospace-engineering-at-sierra-space-4492231447",
+  "https://www.linkedin.com/jobs/view/2027-summer-internship-mechanical-engineering-at-sierra-space-4492221983",
   "https://www.linkedin.com/jobs/view/2027-summer-internship-propulsion-engineering-at-sierra-space-4492229492",
   "https://www.linkedin.com/jobs/view/2027-summer-internship-systems-engineering-at-sierra-space-4492232623",
   "https://www.linkedin.com/jobs/view/2027-summer-internship-test-engineering-at-sierra-space-4497854883",
@@ -24746,6 +24808,7 @@
   "https://www.linkedin.com/jobs/view/design-engineering-intern-at-curtiss-wright-corporation-4463486415",
   "https://www.linkedin.com/jobs/view/design-mechanical-engineering-intern-summer-2027-at-rocketdyne-4490914373",
   "https://www.linkedin.com/jobs/view/development-test-engineering-intern-summer-2027-at-impulse-space-4483162940",
+  "https://www.linkedin.com/jobs/view/e-space-2027-summer-internship-arlington-tx-at-e-space-4464252885",
   "https://www.linkedin.com/jobs/view/electro-mechanical-instrument-intern-summer-2027-at-draper-4486536174",
   "https://www.linkedin.com/jobs/view/engineer-intern-%E2%80%93-system-integration-summer-2027-at-bae-systems-inc-4473712467",
   "https://www.linkedin.com/jobs/view/engineer-intern-at-hop-aero-4496812300",
@@ -24771,6 +24834,7 @@
   "https://www.linkedin.com/jobs/view/flight-test-discipline-engineer-intern-at-lockheed-martin-4497451626",
   "https://www.linkedin.com/jobs/view/flight-test-engineer-intern-summer-2027-at-zipline-4468173938",
   "https://www.linkedin.com/jobs/view/flight-test-instrumentation-engineer-intern-at-lockheed-martin-4491611992",
+  "https://www.linkedin.com/jobs/view/ge-aerospace-research-2027-internship-power-controls-systems-at-ge-aerospace-4501525749",
   "https://www.linkedin.com/jobs/view/ge-aerospace-research-coatings-internship-at-ge-aerospace-4492204517",
   "https://www.linkedin.com/jobs/view/ge-aerospace-research-composites-internship-2027-at-ge-aerospace-4491748290",
   "https://www.linkedin.com/jobs/view/gnc-and-astrodynamics-engineering-intern-summer-2027-at-scout-space-4495460688",
@@ -24801,10 +24865,13 @@
   "https://www.linkedin.com/jobs/view/intern-manufacturing-engineering-at-curtiss-wright-corporation-4475249628",
   "https://www.linkedin.com/jobs/view/intern-manufacturing-engineering-at-l3harris-technologies-4474178829",
   "https://www.linkedin.com/jobs/view/intern-mechanical-engineer-at-l3harris-technologies-4493280406",
+  "https://www.linkedin.com/jobs/view/intern-mechanical-engineering-at-rave-aerospace-4500071167",
   "https://www.linkedin.com/jobs/view/intern-pcba-manufacturing-at-castelion-4491598710",
   "https://www.linkedin.com/jobs/view/intern-qualification-engineering-at-rave-aerospace-4499405052",
   "https://www.linkedin.com/jobs/view/intern-r-d-undergraduate-summer-advanced-concepts-engineering-onsite-at-sandia-national-laboratories-4486581071",
+  "https://www.linkedin.com/jobs/view/intern-spacecraft-systems-integration-and-test-development-at-intuitive-machines-4500483904",
   "https://www.linkedin.com/jobs/view/intern-spacecraft-test-engineering-at-general-atomics-4492212437",
+  "https://www.linkedin.com/jobs/view/intern-structures-design-engineering-at-intuitive-machines-4501585664",
   "https://www.linkedin.com/jobs/view/intern-systems-engineer-at-l3harris-technologies-4497264227",
   "https://www.linkedin.com/jobs/view/intern-systems-engineering-at-l3harris-technologies-4487745894",
   "https://www.linkedin.com/jobs/view/intern-thermal-engineering-at-intuitive-machines-4495264196",
@@ -24844,9 +24911,12 @@
   "https://www.linkedin.com/jobs/view/manufacturing-engineering-intern-summer-2027-at-collins-aerospace-4491755777",
   "https://www.linkedin.com/jobs/view/manufacturing-engineering-intern-summer-2027-at-collins-aerospace-4496774962",
   "https://www.linkedin.com/jobs/view/manufacturing-engineering-intern-summer-2027-at-impulse-space-4490385854",
+  "https://www.linkedin.com/jobs/view/manufacturing-engineering-intern-summer-2027-at-stratolaunch-4484831129",
+  "https://www.linkedin.com/jobs/view/manufacturing-engineering-intern-summer-of-2027-at-crane-aerospace-electronics-4499790611",
   "https://www.linkedin.com/jobs/view/manufacturing-engineering-operations-intern-summer-2027-at-collins-aerospace-4488078225",
   "https://www.linkedin.com/jobs/view/manufacturing-engineering-ops-co-op-spring-summer-2027-at-collins-aerospace-4484016036",
   "https://www.linkedin.com/jobs/view/manufacturing-engineering-ops-co-op-spring-summer-2027-at-collins-aerospace-4491805019",
+  "https://www.linkedin.com/jobs/view/manufacturing-execution-system-mes-co-op-spring-summer-2027-at-collins-aerospace-4501308740",
   "https://www.linkedin.com/jobs/view/material-engineering-co-op-iii-spring-summer-2027-or-summer-fall-2027-at-bae-systems-inc-4478908403",
   "https://www.linkedin.com/jobs/view/material-process-engineering-intern-summer-2027-onsite-at-collins-aerospace-4479754753",
   "https://www.linkedin.com/jobs/view/materials-and-process-engineering-intern-summer-2027-at-rocketdyne-4490925225",
@@ -24879,6 +24949,7 @@
   "https://www.linkedin.com/jobs/view/mechanical-engineering-intern-summer-2027-at-collins-aerospace-4486454952",
   "https://www.linkedin.com/jobs/view/mechanical-engineering-intern-summer-2027-at-collins-aerospace-4489152716",
   "https://www.linkedin.com/jobs/view/mechanical-engineering-intern-summer-2027-at-collins-aerospace-4494167790",
+  "https://www.linkedin.com/jobs/view/mechanical-engineering-intern-summer-2027-at-collins-aerospace-4501306771",
   "https://www.linkedin.com/jobs/view/mechanical-engineering-intern-summer-2027-at-honeywell-aerospace-4460529966",
   "https://www.linkedin.com/jobs/view/mechanical-engineering-intern-summer-2027-at-redwire-4498812879",
   "https://www.linkedin.com/jobs/view/mechanical-engineering-intern-summer-2027-at-redwire-4498822648",
@@ -24930,13 +25001,16 @@
   "https://www.linkedin.com/jobs/view/space-vehicle-systems-engineering-intern-summer-2027-at-bae-systems-inc-4478631376",
   "https://www.linkedin.com/jobs/view/stress-analysis-intern-at-intuitive-machines-4491197997",
   "https://www.linkedin.com/jobs/view/structural-engineer-internship-at-l3harris-technologies-4490507139",
+  "https://www.linkedin.com/jobs/view/structural-engineer-internship-at-l3harris-technologies-4501348725",
   "https://www.linkedin.com/jobs/view/structural-thermal-fluids-engineering-co-op-spring-summer-2027-group-07-74-at-mit-lincoln-laboratory-4490526233",
   "https://www.linkedin.com/jobs/view/structures-and-design-intern-at-intuitive-machines-4491404468",
   "https://www.linkedin.com/jobs/view/summer-2027-%E2%80%93-test-engineering-internship-at-cesiumastro-4472058660",
   "https://www.linkedin.com/jobs/view/summer-2027-advanced-manufacturing-engineering-intern-at-shield-4490792919",
   "https://www.linkedin.com/jobs/view/summer-2027-flight-dynamics-internship-at-cesiumastro-4480585872",
   "https://www.linkedin.com/jobs/view/summer-2027-gnc-internship-at-cesiumastro-4467919249",
+  "https://www.linkedin.com/jobs/view/summer-2027-gnc-internship-at-cesiumastro-4501575314",
   "https://www.linkedin.com/jobs/view/summer-2027-internship-engineering-at-orbital-operations-4489999545",
+  "https://www.linkedin.com/jobs/view/summer-2027-manufacturing-internship-at-cesiumastro-4467929203",
   "https://www.linkedin.com/jobs/view/summer-2027-materials-processes-internship-undergraduate-at-blue-origin-4488594144",
   "https://www.linkedin.com/jobs/view/summer-2027-mechanical-engineering-intern-air-vehicle-systems-and-test-%236465%2B-at-shield-4484714913",
   "https://www.linkedin.com/jobs/view/summer-2027-mechanical-engineering-intern-air-vehicle-systems-and-test-%236465%2B-at-shield-ai-4484714913",
@@ -24997,6 +25071,7 @@
   "https://www.linkedin.com/jobs/view/systems-engineering-internship-at-lockheed-martin-4491630244",
   "https://www.linkedin.com/jobs/view/systems-engineering-internship-summer-2027-at-bae-systems-inc-4488544451",
   "https://www.linkedin.com/jobs/view/systems-integration-test-intern-summer-2027-at-draper-4498653202",
+  "https://www.linkedin.com/jobs/view/tactical-solutions-systems-engineering-intern-summer-2027-at-bae-systems-inc-4498335339",
   "https://www.linkedin.com/jobs/view/test-automation-intern-summer-2027-at-impulse-space-4483183707",
   "https://www.linkedin.com/jobs/view/test-engineer-intern-%E2%80%93-mechanical-and-fluids-at-relativity-space-4476333861",
   "https://www.linkedin.com/jobs/view/test-engineer-intern-at-lockheed-martin-4491933569",
