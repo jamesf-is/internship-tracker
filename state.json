@@ -250,7 +250,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "d4855fb169ba2c2e": {
    "title": "Systems Engineer - Spring/Summer Co-op 2027 - (Onsite)",
@@ -24403,7 +24403,7 @@
   }
  },
  "last_email_date": "2026-12-13",
- "runs": 127,
+ "runs": 128,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
