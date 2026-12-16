@@ -10262,7 +10262,7 @@
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-16",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "a1684a2ad0861d93": {
    "title": "Internship - Ground Support Equipment - Summer 2027",
@@ -10382,7 +10382,7 @@
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-16",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "7b1c3125a69b4645": {
    "title": "Manufacturing Engineering Intern",
@@ -10651,7 +10651,7 @@
    "desc": "Summer 2027",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-16",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "88c577c9fb259eab": {
@@ -10666,7 +10666,7 @@
    "desc": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "0f89b625582a731b": {
@@ -10681,7 +10681,7 @@
    "desc": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
-   "emailed": false,
+   "emailed": true,
    "closed": false
   },
   "fb58378728a23745": {
@@ -10696,7 +10696,82 @@
    "desc": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
-   "emailed": false,
+   "emailed": true,
+   "closed": false
+  },
+  "24e43cac9f9287a6": {
+   "title": "Engineering Intern",
+   "company": "Vulcan Elements",
+   "location": "Benson, NC",
+   "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5503051008",
+   "src": "greenhouse:vulcanelements",
+   "prio": 0,
+   "posted": "2026-12-16",
+   "year_confirmed": false,
+   "desc": "<p><span data-contrast=\"auto\"><span data-ccp-parastyle=\"Normal (Web)\">Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical </span><span data-ccp-parastyle=\"Normal (Web)\">Excellence</span><span data-ccp-parastyle=\"Normal (Web)\"> and Integrity.</span></span><span data-ccp-props=\"{&quot",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "emailed": true,
+   "closed": false
+  },
+  "5480efcabbdb3190": {
+   "title": "Environmental, Health, and Safety Intern",
+   "company": "Vulcan Elements",
+   "location": "Benson, NC",
+   "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5500392008",
+   "src": "greenhouse:vulcanelements",
+   "prio": 0,
+   "posted": "2026-12-16",
+   "year_confirmed": false,
+   "desc": "<p>Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical Excellence and Integrity.&nbsp;<br><br>The intern will work directly with the EHS team and collaborate with Operations, Engineering, Maintenance, and other departments to promote a safe workplace, support regulatory compliance, ",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "emailed": true,
+   "closed": false
+  },
+  "27c81418007beddc": {
+   "title": "Materials Analysis Engineering Intern",
+   "company": "Vulcan Elements",
+   "location": "Research Triangle Park, NC",
+   "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5510782008",
+   "src": "greenhouse:vulcanelements",
+   "prio": 0,
+   "posted": "2026-12-16",
+   "year_confirmed": false,
+   "desc": "<p><span data-contrast=\"none\">Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical Excellence and Integrity.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;134245418&quot;:false,&quot;134245529&quot;:true,&quot;201341983&quot;:0,&quot;33555",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "emailed": true,
+   "closed": false
+  },
+  "e8978719bbc6c590": {
+   "title": "Materials & Process Intern",
+   "company": "Vulcan Elements",
+   "location": "Research Triangle Park, NC",
+   "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5510791008",
+   "src": "greenhouse:vulcanelements",
+   "prio": 0,
+   "posted": "2026-12-16",
+   "year_confirmed": false,
+   "desc": "<p><span data-contrast=\"none\">Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical Excellence and Integrity.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;134245418&quot;:false,&quot;134245529&quot;:true,&quot;201341983&quot;:0,&quot;33555",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "emailed": true,
+   "closed": false
+  },
+  "9f4056180bfddc12": {
+   "title": "SCADA/HMI Engineering Intern",
+   "company": "Vulcan Elements",
+   "location": "Benson, NC",
+   "url": "https://job-boards.greenhouse.io/vulcanelements/jobs/5507034008",
+   "src": "greenhouse:vulcanelements",
+   "prio": 0,
+   "posted": "2026-12-16",
+   "year_confirmed": false,
+   "desc": "<p><span class=\"TextRun SCXW115039943 BCX8\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW115039943 BCX8\">Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW115039943 BCX8\">Excellence",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "emailed": true,
    "closed": false
   }
  },
@@ -24462,8 +24537,8 @@
    "checked": "2026-12-08"
   }
  },
- "last_email_date": "2026-12-13",
- "runs": 132,
+ "last_email_date": "2026-12-16",
+ "runs": 133,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
@@ -24577,6 +24652,11 @@
   "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003",
   "https://job-boards.greenhouse.io/vardaspace/jobs/8010682003",
   "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
+  "https://job-boards.greenhouse.io/vulcanelements/jobs/5500392008",
+  "https://job-boards.greenhouse.io/vulcanelements/jobs/5503051008",
+  "https://job-boards.greenhouse.io/vulcanelements/jobs/5507034008",
+  "https://job-boards.greenhouse.io/vulcanelements/jobs/5510782008",
+  "https://job-boards.greenhouse.io/vulcanelements/jobs/5510791008",
   "https://jobs.ashbyhq.com/northwoodspace/1951df5b-c84e-47d9-860d-53e5d3045f6f",
   "https://jobs.ashbyhq.com/northwoodspace/6081eebf-7021-4a3f-a34f-78c91c94fcd3",
   "https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97",
@@ -24729,6 +24809,7 @@
   "https://parsons.wd5.myworkdayjobs.com/en-US/Search/job/US---SC-Columbia/Drainage-Engineering-Intern---Summer-2027_R185685-1",
   "https://parsons.wd5.myworkdayjobs.com/en-US/Search/job/US---VA-Herndon/Engineering-Internship-Summer-2027_R186304",
   "https://parsons.wd5.myworkdayjobs.com/en-US/Search/job/US---WA-Seattle/Bridge-and-Structural-Intern_R187778",
+  "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637",
   "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501298",
   "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Broomfield-CO/Summer-2027-Manufacturing-Engineer-Intern_R26389",
   "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/Summer-2027-Test-Framework-Intern_R26396",
@@ -24924,11 +25005,13 @@
   "https://www.linkedin.com/jobs/view/intern-manufacturing-engineer-at-l3harris-technologies-4489640174",
   "https://www.linkedin.com/jobs/view/intern-manufacturing-engineering-at-curtiss-wright-corporation-4475249628",
   "https://www.linkedin.com/jobs/view/intern-manufacturing-engineering-at-l3harris-technologies-4474178829",
+  "https://www.linkedin.com/jobs/view/intern-materials-testing-at-intuitive-machines-4502624060",
   "https://www.linkedin.com/jobs/view/intern-mechanical-engineer-at-l3harris-technologies-4493280406",
   "https://www.linkedin.com/jobs/view/intern-mechanical-engineering-at-rave-aerospace-4500071167",
   "https://www.linkedin.com/jobs/view/intern-pcba-manufacturing-at-castelion-4491598710",
   "https://www.linkedin.com/jobs/view/intern-qualification-engineering-at-rave-aerospace-4499405052",
   "https://www.linkedin.com/jobs/view/intern-r-d-undergraduate-summer-advanced-concepts-engineering-onsite-at-sandia-national-laboratories-4486581071",
+  "https://www.linkedin.com/jobs/view/intern-solar-array-mechanism-engineering-at-intuitive-machines-4502622113",
   "https://www.linkedin.com/jobs/view/intern-spacecraft-systems-integration-and-test-development-at-intuitive-machines-4500483904",
   "https://www.linkedin.com/jobs/view/intern-spacecraft-test-engineering-at-general-atomics-4492212437",
   "https://www.linkedin.com/jobs/view/intern-structures-design-engineering-at-intuitive-machines-4501585664",
@@ -25118,6 +25201,7 @@
   "https://www.linkedin.com/jobs/view/systems-engineering-intern-at-l3harris-technologies-4470927634",
   "https://www.linkedin.com/jobs/view/systems-engineering-intern-at-l3harris-technologies-4480591292",
   "https://www.linkedin.com/jobs/view/systems-engineering-intern-at-lockheed-martin-4488965548",
+  "https://www.linkedin.com/jobs/view/systems-engineering-intern-at-lockheed-martin-4500312138",
   "https://www.linkedin.com/jobs/view/systems-engineering-intern-bmc2-onsite-at-collins-aerospace-4486804846",
   "https://www.linkedin.com/jobs/view/systems-engineering-intern-clifton-nj-at-l3harris-technologies-4481564747",
   "https://www.linkedin.com/jobs/view/systems-engineering-intern-cns-onsite-at-collins-aerospace-4473009769",
