@@ -3407,7 +3407,7 @@
    "first_seen": "2026-10-16",
    "last_seen": "2026-12-17",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "6b06da7e5696701c": {
    "title": "ISC URDP - Engineering - Summer 2027 Intern Phoenix AZ (U.S. Person Required)",
@@ -24553,7 +24553,7 @@
   }
  },
  "last_email_date": "2026-12-17",
- "runs": 135,
+ "runs": 136,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
