@@ -306,7 +306,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-18",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "5444ccd15a9ac119": {
    "title": "Mechanical Engineering Intern (Summer 2027)",
@@ -2987,7 +2987,7 @@
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "73ebcdeb77ff1a51": {
    "title": "Aeronautical Engineer (Vehicle Systems) - Intern",
@@ -3077,7 +3077,7 @@
    "first_seen": "2026-10-15",
    "last_seen": "2026-12-18",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "14e79da9e05b1d53": {
    "title": "Material/Process Engineering Intern (Summer 2027)(Onsite)",
@@ -3662,7 +3662,7 @@
    "first_seen": "2026-10-17",
    "last_seen": "2026-12-18",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "9c354d7815726c5c": {
    "title": "Test Engineering Intern",
@@ -24673,7 +24673,7 @@
   }
  },
  "last_email_date": "2026-12-18",
- "runs": 137,
+ "runs": 138,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
