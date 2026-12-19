@@ -3390,9 +3390,9 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-19",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "174ce6475a51e47c": {
    "title": "Manufacturing Engineer - Summer Internship 2027",
@@ -3405,9 +3405,9 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "6b06da7e5696701c": {
    "title": "ISC URDP - Engineering - Summer 2027 Intern Phoenix AZ (U.S. Person Required)",
@@ -7035,7 +7035,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-19",
    "emailed": true,
    "closed": false
   },
@@ -24703,7 +24703,7 @@
   }
  },
  "last_email_date": "2026-12-19",
- "runs": 139,
+ "runs": 140,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
