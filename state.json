@@ -3240,9 +3240,9 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "f5d8e67c6d4c27ec": {
    "title": "Mechanical Design Engineering Intern (Summer 2027)",
@@ -7215,7 +7215,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-21",
    "emailed": true,
    "closed": false
   },
@@ -24778,7 +24778,7 @@
   }
  },
  "last_email_date": "2026-12-21",
- "runs": 143,
+ "runs": 144,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
