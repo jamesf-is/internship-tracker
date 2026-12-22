@@ -3797,7 +3797,7 @@
    "first_seen": "2026-10-18",
    "last_seen": "2026-12-22",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "f4a66e807c3da0e8": {
    "title": "Vehicle Operations Engineering Intern \u2013 Summer 2027",
@@ -4397,7 +4397,7 @@
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-22",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "b7c4283d743928ea": {
    "title": "Mechanical Design Engineer Summer Intern",
@@ -24868,7 +24868,7 @@
   }
  },
  "last_email_date": "2026-12-22",
- "runs": 145,
+ "runs": 146,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
