@@ -11010,7 +11010,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "emailed": true,
    "closed": false
   },
@@ -11192,6 +11192,21 @@
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
    "emailed": true,
+   "closed": false
+  },
+  "e9b81027482e5a89": {
+   "title": "Intern - Test Automation Engineer (Summer 2027)",
+   "company": "North Atlantic Industries",
+   "location": "Bohemia, NY",
+   "url": "https://www.linkedin.com/jobs/view/intern-test-automation-engineer-summer-2027-at-north-atlantic-industries-4503828782",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-23",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "emailed": false,
    "closed": false
   }
  },
@@ -24958,7 +24973,7 @@
   }
  },
  "last_email_date": "2026-12-23",
- "runs": 147,
+ "runs": 148,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
