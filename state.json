@@ -4380,9 +4380,9 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "34fab058d4acee11": {
    "title": "Mechanical Engineering Intern (Summer 2027)",
@@ -7230,7 +7230,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "emailed": true,
    "closed": false
   },
@@ -7395,7 +7395,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "emailed": true,
    "closed": false
   },
@@ -11100,7 +11100,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "emailed": true,
    "closed": false
   },
@@ -11237,6 +11237,21 @@
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
    "emailed": true,
+   "closed": false
+  },
+  "c455889dd0c66857": {
+   "title": "GE Aerospace Research - 2027 Internship:  Electric Machines and Systems",
+   "company": "GE Aerospace",
+   "location": "Niskayuna, NY",
+   "url": "https://www.linkedin.com/jobs/view/ge-aerospace-research-2027-internship-electric-machines-and-systems-at-ge-aerospace-4497826938",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-24",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "emailed": false,
    "closed": false
   }
  },
@@ -25003,7 +25018,7 @@
   }
  },
  "last_email_date": "2026-12-24",
- "runs": 149,
+ "runs": 150,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
