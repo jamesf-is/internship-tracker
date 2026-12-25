@@ -7350,7 +7350,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-25",
    "emailed": true,
    "closed": false
   },
@@ -11175,7 +11175,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "emailed": true,
    "closed": false
   },
@@ -25018,7 +25018,7 @@
   }
  },
  "last_email_date": "2026-12-25",
- "runs": 151,
+ "runs": 152,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
