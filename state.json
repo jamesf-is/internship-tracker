@@ -3617,7 +3617,7 @@
    "first_seen": "2026-10-17",
    "last_seen": "2026-12-29",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "d7af0cf54e14824f": {
    "title": "Avionics Systems/Test Engineering Intern \u2013 Summer 2027",
@@ -4082,7 +4082,7 @@
    "first_seen": "2026-10-20",
    "last_seen": "2026-12-29",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "90a7c4a712f32351": {
    "title": "Systems Engineer Intern- Onsite",
@@ -5192,7 +5192,7 @@
    "first_seen": "2026-10-25",
    "last_seen": "2026-12-29",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "c95310cf654c1f5e": {
    "title": "Space Systems Engineering - System Operations and Sustainment Intern, Summer 2027",
@@ -5222,7 +5222,7 @@
    "first_seen": "2026-10-25",
    "last_seen": "2026-12-29",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "b921ae34b4e3c901": {
    "title": "2027 Systems Engineer Intern - Cape Canaveral FL",
@@ -25153,7 +25153,7 @@
   }
  },
  "last_email_date": "2026-12-29",
- "runs": 159,
+ "runs": 160,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
