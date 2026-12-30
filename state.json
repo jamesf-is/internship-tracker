@@ -122,7 +122,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -150,7 +150,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -696,7 +696,7 @@
    "posted": "2026-09-21",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -710,7 +710,7 @@
    "posted": "2026-09-30",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -752,7 +752,7 @@
    "posted": "2026-09-24",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -766,7 +766,7 @@
    "posted": "2026-09-18",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -808,7 +808,7 @@
    "posted": "2026-09-18",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1018,7 +1018,7 @@
    "posted": "2026-10-02",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1032,7 +1032,7 @@
    "posted": "2026-09-29",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1060,7 +1060,7 @@
    "posted": "2026-09-30",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1102,7 +1102,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1130,7 +1130,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1200,7 +1200,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1214,7 +1214,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1228,7 +1228,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1256,7 +1256,7 @@
    "posted": "2026-09-16",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1342,7 +1342,7 @@
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-29",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "f8b057a3a1139786": {
    "title": "Structural Analysis Intern Summer 2027",
@@ -1396,7 +1396,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1410,7 +1410,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1424,7 +1424,7 @@
    "posted": "2026-09-17",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1494,7 +1494,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1508,7 +1508,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1536,7 +1536,7 @@
    "posted": "2026-09-09",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1550,7 +1550,7 @@
    "posted": "2026-08-03",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1578,7 +1578,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1592,7 +1592,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1620,7 +1620,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -1704,7 +1704,7 @@
    "posted": "2026-10-01",
    "year_confirmed": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -2790,7 +2790,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -2850,7 +2850,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -2867,7 +2867,7 @@
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-29",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "ca60e0be25b3892f": {
    "title": "2027 H/W Mechanical Engineering Intern \u2013 Annapolis MD",
@@ -3120,7 +3120,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Advanced Reentry Technologies</strong></p> <p><strong>Who We Are:<br></strong></p> <p>Inversion is an aerospace and defense company pioneering advanced reentry technology to enable next-generation capabilities from space. By combining high-performance materials, precision aerodynamics, and mission-driven autonomy, Inversion is transforming reentry into an operational capability for an entirely new class of missions.</p> <p>The company\u2019s highly maneuverable reentry spacecraft, Arc, is designed for rapid global cargo delivery, hypersonic testing, and other n",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -3135,7 +3135,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Advanced Reentry Technologies</strong></p> <p><strong>Who We Are:<br></strong></p> <p>Inversion is an aerospace and defense company pioneering advanced reentry technology to enable next-generation capabilities from space. By combining high-performance materials, precision aerodynamics, and mission-driven autonomy, Inversion is transforming reentry into an operational capability for an entirely new class of missions.</p> <p>The company\u2019s highly maneuverable reentry spacecraft, Arc, is designed for rapid global cargo delivery, hypersonic testing, and other n",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -3480,7 +3480,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Advanced Reentry Technologies</strong></p> <p><strong>Who We Are:<br></strong></p> <p>Inversion is an aerospace and defense company pioneering advanced reentry technology to enable next-generation capabilities from space. By combining high-performance materials, precision aerodynamics, and mission-driven autonomy, Inversion is transforming reentry into an operational capability for an entirely new class of missions.</p> <p>The company\u2019s highly maneuverable reentry spacecraft, Arc, is designed for rapid global cargo delivery, hypersonic testing, and other n",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -3705,7 +3705,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><h2><span data-contrast=\"none\">About Varda</span></h2> <p>Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules.&nbsp;<strong>Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses.</strong></p> <p>From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products use",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -4080,9 +4080,9 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "90a7c4a712f32351": {
    "title": "Systems Engineer Intern- Onsite",
@@ -4245,7 +4245,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>ABOUT ROCKET LAB</strong></p> <p>Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us.</p></div><div> <div> <p>As a&nbsp;Grounds Systems&nbsp;Engineering&nbsp;Intern&nbsp;based at Rocket Lab\u2019s site in&nbsp;Stennis,&nbsp;Mississippi, you will have the opportunity to support the&nbsp;Test Ground Syst",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -6032,7 +6032,7 @@
    "first_seen": "2026-10-30",
    "last_seen": "2026-11-01",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "bf06c97ae826c3b4": {
    "title": "Mechanical Design Intern, Mechanical Systems",
@@ -6047,7 +6047,7 @@
    "first_seen": "2026-10-30",
    "last_seen": "2026-10-30",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "0bb2b410355274d5": {
    "title": "Summer 2027 Internship \u2013 Mechanical Engineering",
@@ -6077,7 +6077,7 @@
    "first_seen": "2026-10-30",
    "last_seen": "2026-11-01",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "250a98709ed889bd": {
    "title": "Systems Engineering Coop - Spring/Summer- Onsite",
@@ -6092,7 +6092,7 @@
    "first_seen": "2026-10-30",
    "last_seen": "2026-11-23",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "c5935ec543df090a": {
    "title": "Manufacturing Engineer Intern",
@@ -6107,7 +6107,7 @@
    "first_seen": "2026-10-30",
    "last_seen": "2026-11-19",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "d8bf895876597b8c": {
    "title": "Manufacturing Engineering Intern III (Summer 2027), Greenlawn, NY",
@@ -6122,7 +6122,7 @@
    "first_seen": "2026-10-30",
    "last_seen": "2026-12-13",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "7699941058f026c6": {
    "title": "Summer 2027 - GNC Internship",
@@ -6137,7 +6137,7 @@
    "first_seen": "2026-10-30",
    "last_seen": "2026-11-19",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "2a1d1240a7ccf120": {
    "title": "2027 Modeling Simulation and Analysis Engineering Intern- Roy UT",
@@ -6152,7 +6152,7 @@
    "first_seen": "2026-10-30",
    "last_seen": "2026-10-30",
    "emailed": true,
-   "closed": false
+   "closed": true
   },
   "c75dbb4f3078c8af": {
    "title": "Mission Applications Intern (Summer 2027)",
@@ -6810,7 +6810,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>ABOUT ROCKET LAB</strong></p> <p>Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us.</p></div><div> <div> <p>As a&nbsp;Grounds Systems&nbsp;Engineering&nbsp;Intern&nbsp;based at Rocket Lab\u2019s site in&nbsp;Middle River,&nbsp;Maryland&nbsp;you will have the opportunity to support the&nbsp;team as th",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -6885,7 +6885,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -7170,7 +7170,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><h2><span data-contrast=\"none\">About Varda</span></h2> <p>Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules.&nbsp;<strong>Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses.</strong></p> <p>From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products use",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -8490,7 +8490,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -8895,7 +8895,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -9600,7 +9600,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -10560,7 +10560,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><p><strong>Welcome to Planet. We believe in using space to help life on Earth.</strong></p> <p>Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.</p> <p>Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power res",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -10650,7 +10650,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -10710,7 +10710,7 @@
    "year_confirmed": false,
    "desc": "<p><span data-contrast=\"auto\"><span data-ccp-parastyle=\"Normal (Web)\">Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical </span><span data-ccp-parastyle=\"Normal (Web)\">Excellence</span><span data-ccp-parastyle=\"Normal (Web)\"> and Integrity.</span></span><span data-ccp-props=\"{&quot",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -10725,7 +10725,7 @@
    "year_confirmed": false,
    "desc": "<p>Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical Excellence and Integrity.&nbsp;<br><br>The intern will work directly with the EHS team and collaborate with Operations, Engineering, Maintenance, and other departments to promote a safe workplace, support regulatory compliance, ",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -10740,7 +10740,7 @@
    "year_confirmed": false,
    "desc": "<p><span data-contrast=\"none\">Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical Excellence and Integrity.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;134245418&quot;:false,&quot;134245529&quot;:true,&quot;201341983&quot;:0,&quot;33555",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -10755,7 +10755,7 @@
    "year_confirmed": false,
    "desc": "<p><span data-contrast=\"none\">Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical Excellence and Integrity.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;134245418&quot;:false,&quot;134245529&quot;:true,&quot;201341983&quot;:0,&quot;33555",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -10770,7 +10770,7 @@
    "year_confirmed": false,
    "desc": "<p><span class=\"TextRun SCXW115039943 BCX8\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW115039943 BCX8\">Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW115039943 BCX8\">Excellence",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -10785,7 +10785,7 @@
    "year_confirmed": false,
    "desc": "<p><span class=\"TextRun SCXW115039943 BCX8\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW115039943 BCX8\">Vulcan Elements is manufacturing American rare-earth permanent magnets for a secure, resilient future. With a focus on national security and economic resiliency, we serve critical industries such as defense, aerospace, and automotive powering a high-technology future. Vulcan Elements is building a team of ambitious professionals committed to Mission Focus, Technical </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW115039943 BCX8\">Excellence",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -10800,7 +10800,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -11190,7 +11190,7 @@
    "year_confirmed": false,
    "desc": "<div class=\"content-intro\"><p><strong>ABOUT ROCKET LAB</strong></p> <p>Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us.</p></div><p><strong><span data-contrast=\"auto\">ABOUT THE ROLE</span></strong> <span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:0,&quot;3",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -11220,7 +11220,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -11235,7 +11235,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -11265,7 +11265,7 @@
    "year_confirmed": true,
    "desc": "Summer 2027",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -11355,7 +11355,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -11370,7 +11370,7 @@
    "year_confirmed": true,
    "desc": "<div class=\"content-intro\"><div style=\"font-family: 'Instrument Sans', 'Segoe UI', Trebuchet MS, Tahoma, sans-serif;\"> <p style=\"line-height: 1.4;\">Vast is developing next-generation space stations and space infrastructure using an incremental, hardware-rich, and capital-efficient approach. Vast is rapidly developing its multi-module Haven Station to support a continuous human presence in space for America and its allies, enabling advanced microgravity research and manufacturing, and supporting a growing space economy for government, corporate, and private customers. Haven Demo\u2019s 2025 success ",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   },
@@ -11385,7 +11385,67 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "emailed": true,
+   "closed": false
+  },
+  "4d5c34aa4e1e07a9": {
+   "title": "Propulsion Engineering Intern",
+   "company": "Quantum Space",
+   "location": "Rockville, MD",
+   "url": "https://www.linkedin.com/jobs/view/propulsion-engineering-intern-at-quantum-space-4507099203",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-29",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "emailed": true,
+   "closed": false
+  },
+  "34216f54489fb99b": {
+   "title": "Summer Engineering Cadet (Intern)",
+   "company": "Redwire",
+   "location": "Goleta, CA",
+   "url": "https://www.linkedin.com/jobs/view/summer-engineering-cadet-intern-at-redwire-4507530521",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-30",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "emailed": true,
+   "closed": false
+  },
+  "646407f6ccb88aea": {
+   "title": "Intern, Systems Engineering",
+   "company": "Intuitive Machines",
+   "location": "Palo Alto, CA",
+   "url": "https://www.linkedin.com/jobs/view/intern-systems-engineering-at-intuitive-machines-4507099969",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-29",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "emailed": true,
+   "closed": false
+  },
+  "4514b28de23e8a8a": {
+   "title": "Spacecraft Operations Intern Summer 2027",
+   "company": "Rocket Lab Corporation",
+   "location": "Littleton, CO",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003",
+   "src": "greenhouse:rocketlab",
+   "prio": 0,
+   "posted": "2026-12-30",
+   "year_confirmed": true,
+   "desc": "<div class=\"content-intro\"><p><strong>ABOUT ROCKET LAB</strong></p> <p>Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us.</p></div><div> <div> <p>&nbsp;</p> </div> </div> <p data-pm-slice=\"1 3 []\">As a Spacecraft Operations Intern based at Rocket Lab\u2019s site in Littleton, Colorado, you will accelerate automation and DevOps capabiliti",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
    "emailed": true,
    "closed": false
   }
@@ -25152,8 +25212,8 @@
    "checked": "2026-12-22"
   }
  },
- "last_email_date": "2026-12-29",
- "runs": 160,
+ "last_email_date": "2026-12-30",
+ "runs": 161,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
@@ -25258,6 +25318,7 @@
   "https://job-boards.greenhouse.io/rocketlab/jobs/8007202003",
   "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
   "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003",
+  "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003",
   "https://job-boards.greenhouse.io/vardaspace/jobs/7527870003",
   "https://job-boards.greenhouse.io/vardaspace/jobs/7865601003",
   "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003",
@@ -25657,6 +25718,7 @@
   "https://www.linkedin.com/jobs/view/intern-systems-engineer-at-l3harris-technologies-4497264227",
   "https://www.linkedin.com/jobs/view/intern-systems-engineer-at-l3harris-technologies-4503991417",
   "https://www.linkedin.com/jobs/view/intern-systems-engineering-1300-500-products-at-intuitive-machines-4505107371",
+  "https://www.linkedin.com/jobs/view/intern-systems-engineering-at-intuitive-machines-4507099969",
   "https://www.linkedin.com/jobs/view/intern-systems-engineering-at-l3harris-technologies-4487745894",
   "https://www.linkedin.com/jobs/view/intern-technical-undergraduate-summer-z-zbl-pp-dev-engineering-onsite-at-sandia-national-laboratories-4504087437",
   "https://www.linkedin.com/jobs/view/intern-test-automation-engineer-summer-2027-at-north-atlantic-industries-4503828782",
@@ -25768,6 +25830,7 @@
   "https://www.linkedin.com/jobs/view/propulsion-engineer-intern-at-relativity-space-4476331852",
   "https://www.linkedin.com/jobs/view/propulsion-engineer-intern-summer-2027-at-astranis-space-technologies-4469606549",
   "https://www.linkedin.com/jobs/view/propulsion-engineering-intern-at-astro-mechanica-4486465210",
+  "https://www.linkedin.com/jobs/view/propulsion-engineering-intern-at-quantum-space-4507099203",
   "https://www.linkedin.com/jobs/view/propulsion-engineering-intern-summer-2027-at-impulse-space-4481516781",
   "https://www.linkedin.com/jobs/view/propulsion-engineering-intern-summer-2027-at-rocketdyne-4490924265",
   "https://www.linkedin.com/jobs/view/propulsion-intern-aerospace-engineering-at-intuitive-machines-4489516463",
@@ -25818,6 +25881,7 @@
   "https://www.linkedin.com/jobs/view/summer-2027-systems-engineering-internship-at-cesiumastro-4467918289",
   "https://www.linkedin.com/jobs/view/summer-2027-systems-engineering-internship-at-cesiumastro-4472219438",
   "https://www.linkedin.com/jobs/view/summer-engineer-intern-at-parallax-space-4507030752",
+  "https://www.linkedin.com/jobs/view/summer-engineering-cadet-intern-at-redwire-4507530521",
   "https://www.linkedin.com/jobs/view/summer-intern-2027-additive-engineer-at-agile-space-industries-4493108720",
   "https://www.linkedin.com/jobs/view/summer-intern-2027-analysis-engineer-at-agile-space-industries-4493124205",
   "https://www.linkedin.com/jobs/view/summer-intern-2027-manufacturing-engineer-at-agile-space-industries-4493123245",
