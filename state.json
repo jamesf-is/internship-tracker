@@ -6105,9 +6105,9 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-19",
+   "last_seen": "2026-12-31",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "d8bf895876597b8c": {
    "title": "Manufacturing Engineering Intern III (Summer 2027), Greenlawn, NY",
@@ -8775,7 +8775,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-31",
    "emailed": true,
    "closed": false
   },
@@ -10170,7 +10170,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-31",
    "emailed": true,
    "closed": false
   },
@@ -11462,6 +11462,36 @@
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31",
    "emailed": true,
+   "closed": false
+  },
+  "51eb7d4015e5a509": {
+   "title": "Manufacturing Engineering Intern (Salt Lake City, UT)",
+   "company": "L3Harris Technologies",
+   "location": "Salt Lake City, UT",
+   "url": "https://www.linkedin.com/jobs/view/manufacturing-engineering-intern-salt-lake-city-ut-at-l3harris-technologies-4476344784",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-31",
+   "year_confirmed": false,
+   "desc": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "emailed": false,
+   "closed": false
+  },
+  "db02a7599220c845": {
+   "title": "Manufacturing / Industrial Engineering Intern - Summer 2027",
+   "company": "BAE Systems, Inc.",
+   "location": "Fort Wayne, IN",
+   "url": "https://www.linkedin.com/jobs/view/manufacturing-industrial-engineering-intern-summer-2027-at-bae-systems-inc-4490477704",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2026-12-31",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "emailed": false,
    "closed": false
   }
  },
@@ -25228,7 +25258,7 @@
   }
  },
  "last_email_date": "2026-12-31",
- "runs": 162,
+ "runs": 163,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
