@@ -3615,9 +3615,9 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "d7af0cf54e14824f": {
    "title": "Avionics Systems/Test Engineering Intern \u2013 Summer 2027",
@@ -5640,9 +5640,9 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-12",
+   "last_seen": "2027-01-01",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "0440c61a8932acad": {
    "title": "Systems Engineering Intern",
@@ -5850,9 +5850,9 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-12",
+   "last_seen": "2027-01-01",
    "emailed": true,
-   "closed": true
+   "closed": false
   },
   "65ab8ca4d6b09843": {
    "title": "Test Engineer Intern, Build & Operations",
@@ -8355,7 +8355,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-12",
+   "last_seen": "2027-01-01",
    "emailed": true,
    "closed": false
   },
@@ -8490,7 +8490,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "emailed": true,
    "closed": false
   },
@@ -9105,7 +9105,7 @@
    "year_confirmed": true,
    "desc": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-12",
+   "last_seen": "2027-01-01",
    "emailed": true,
    "closed": false
   },
@@ -10530,7 +10530,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2027-01-01",
    "emailed": true,
    "closed": false
   },
@@ -11430,7 +11430,7 @@
    "year_confirmed": false,
    "desc": "",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "emailed": true,
    "closed": false
   },
@@ -11492,6 +11492,21 @@
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31",
    "emailed": true,
+   "closed": false
+  },
+  "a97ec7fa4106ec53": {
+   "title": "Spacecraft Operations Intern Summer 2027",
+   "company": "PSC by Rocket Lab",
+   "location": "Long Beach, CA",
+   "url": "https://www.linkedin.com/jobs/view/spacecraft-operations-intern-summer-2027-at-psc-by-rocket-lab-4507907460",
+   "src": "linkedin",
+   "prio": 2,
+   "posted": "2027-01-01",
+   "year_confirmed": true,
+   "desc": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "emailed": false,
    "closed": false
   }
  },
@@ -25258,7 +25273,7 @@
   }
  },
  "last_email_date": "2027-01-01",
- "runs": 164,
+ "runs": 165,
  "emailed_urls": [
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architecture-Undergrad-Intern_R016772",
   "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
